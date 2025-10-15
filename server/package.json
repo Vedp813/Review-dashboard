@@ -1,0 +1,16 @@
+{
+  "name": "flex-reviews-server",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "dotenv": "^16.1.4",
+    "node-fetch": "^2.6.7"
+  }
+}

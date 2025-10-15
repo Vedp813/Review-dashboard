@@ -1,0 +1,51 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "id": 7453,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+      "reviewCategory": [
+        { "category": "cleanliness", "rating": 10 },
+        { "category": "communication", "rating": 10 },
+        { "category": "respect_house_rules", "rating": 10 }
+      ],
+      "submittedAt": "2020-08-21 22:45:14",
+      "guestName": "Shane Finkelstein",
+      "listingName": "2B N1 A - 29 Shoreditch Heights",
+      "channel": "airbnb"
+    },
+    {
+      "id": 8123,
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 4.8,
+      "publicReview": "Great place, had a couple of minor issues with hot water.",
+      "reviewCategory": [
+        { "category": "cleanliness", "rating": 9 },
+        { "category": "value", "rating": 8 }
+      ],
+      "submittedAt": "2021-05-11 10:12:03",
+      "guestName": "Ava M.",
+      "listingName": "1A - 12 Kingly Court",
+      "channel": "booking"
+    },
+    {
+      "id": 9001,
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 3.2,
+      "publicReview": "Noise from construction nearby made it hard to sleep.",
+      "reviewCategory": [
+        { "category": "location", "rating": 5 },
+        { "category": "noise_level", "rating": 2 }
+      ],
+      "submittedAt": "2022-09-01 08:00:00",
+      "guestName": "Carlos R",
+      "listingName": "3C - 5 Brick Lane",
+      "channel": "google"
+    }
+  ]
+}
